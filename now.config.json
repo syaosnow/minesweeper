@@ -1,0 +1,6 @@
+{
+  "scope": "x_snc_minesweefdcl",
+  "scopeId": "d60436422f253294b76f642bcfa4e397",
+  "name": "Minesweefdcl",
+  "tsconfigPath": "./src/server/tsconfig.json"
+}
